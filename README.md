@@ -18,9 +18,9 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 👷 What I'm currently working on
 
-- [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (today)
 - [jeromegamez/cookiecutter-php](https://github.com/jeromegamez/cookiecutter-php) - Cookiecutter template for new PHP projects. (today)
 - [jeromegamez/cookiecutter-php-test](https://github.com/jeromegamez/cookiecutter-php-test) - A library that does awesome things (today)
+- [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (today)
 - [beste/firebase-php](https://github.com/beste/firebase-php) - Unofficial Firebase Admin SDK for PHP (3 days ago)
 - [beste/renovate-config](https://github.com/beste/renovate-config) - BESTE Renovate Config (3 days ago)
 - [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (3 days ago)
@@ -50,14 +50,14 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 - [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) ([1.6.0](https://github.com/beste/latlon-geohash-php/releases/tag/1.6.0), 1 week ago) - 🌍 Gustavo Niemeyer's geocoding system
 - [beste/gcp-metadata-php](https://github.com/beste/gcp-metadata-php) ([1.5.0](https://github.com/beste/gcp-metadata-php/releases/tag/1.5.0), 1 week ago) - Get the metadata from a Google Cloud Platform environment.
 - [beste/laravel-firebase](https://github.com/beste/laravel-firebase) ([7.3.0](https://github.com/beste/laravel-firebase/releases/tag/7.3.0), 1 week ago) - A Laravel package for the Firebase PHP Admin SDK
-- [beste/firebase-bundle](https://github.com/beste/firebase-bundle) ([6.2.0](https://github.com/beste/firebase-bundle/releases/tag/6.2.0), 1 week ago) - A Symfony Bundle for the Firebase PHP Admin SDK
+- [beste/firebase-bundle](https://github.com/beste/firebase-bundle) ([6.2.0](https://github.com/beste/firebase-bundle/releases/tag/6.2.0), 2 weeks ago) - A Symfony Bundle for the Firebase PHP Admin SDK
 - [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) ([5.6.2](https://github.com/beste/firebase-tokens-php/releases/tag/5.6.2), 1 month ago) - A PHP library to work with Firebase tokens
 - [beste/clock](https://github.com/beste/clock) ([4.0.0](https://github.com/beste/clock/releases/tag/4.0.0), 3 months ago) - ⏱ A collection of Clock implementations.
 - [beste/in-memory-cache-php](https://github.com/beste/in-memory-cache-php) ([1.6.0](https://github.com/beste/in-memory-cache-php/releases/tag/1.6.0), 3 months ago) - A PSR-6 In-Memory cache that can be used as a fallback implementation and/or in tests.
 
 #### 🔨 My recent Pull Requests
 
-- [Remove unused internal code, dev dependencies, and stale config](https://github.com/beste/firebase-php/pull/1166) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
+- [Remove unused internal code, dev dependencies, and stale config](https://github.com/beste/firebase-php/pull/1166) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
 - [Add workflow security analysis and migrate to Renovate](https://github.com/beste/laravel-firebase/pull/268) on [beste/laravel-firebase](https://github.com/beste/laravel-firebase) (1 week ago)
 - [Update PHP CI and add workflow security analysis](https://github.com/beste/latlon-geohash-php/pull/24) on [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) (1 week ago)
 - [Add shared Renovate and GitHub Actions security configuration](https://github.com/beste/kirby-plainkit/pull/2) on [beste/kirby-plainkit](https://github.com/beste/kirby-plainkit) (1 week ago)
@@ -70,16 +70,16 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### ⭐ Recent Stars
 
-- [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. (4 days ago)
+- [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (today)
+- [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. (5 days ago)
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - A free Chromium browser for the Mac: Arc's sidebar, Dia's polish. Chat on Discord: discord.gg/TdhuXrbcA6 (2 weeks ago)
 - [Freika/dawarich](https://github.com/Freika/dawarich) - Your favorite self-hostable alternative to Google Timeline (Google Location History) (3 weeks ago)
 - [adulau/svg-sanitize](https://github.com/adulau/svg-sanitize) - svg-sanitize - restrictive, visual-only SVG sanitizer (3 weeks ago)
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone (4 weeks ago)
-- [finamp-app/finamp](https://github.com/finamp-app/finamp) - An open source music player made for Jellyfin (4 weeks ago)
+- [finamp-app/finamp](https://github.com/finamp-app/finamp) - An open source music player made for Jellyfin (1 month ago)
 - [tinyauthapp/tinyauth](https://github.com/tinyauthapp/tinyauth) - The tiniest OpenID Certified™ authorization and authentication server you have ever seen. (1 month ago)
 - [talbs/tiny-tells](https://github.com/talbs/tiny-tells) - Give your app's status a face: six tiny animated characters in one <tiny-tell> element. (1 month ago)
 - [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) - The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS. (1 month ago)
-- [Pronexsteam/deviload](https://github.com/Pronexsteam/deviload) - Free desktop app for music and video. Devil Music: a full player for the YouTube Music catalog and your own files, with synced lyrics, themes and listening stats. Downloads from 1000+ sites with yt-dlp, clips in Devil Cut, conversion in Devil Convert. Rust + Tauri 2 · Windows, Linux, macOS test · EN/RU/ES. (1 month ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
