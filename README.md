@@ -11,7 +11,7 @@ I have a special affinity for code quality, stability, and legacy software,
 and consider no code base to be unmaintainable 💪🏻.
 
 My most prolific project is the (unofficial)
-[Firebase Admin SDK for PHP](https://github.com/kreait/firebase-php) and its
+[Firebase Admin SDK for PHP](https://github.com/beste/firebase-php) and its
 related libraries, which are
 [downloaded 3M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
 projects at [BESTE](https://github.com/beste) and my [personal](https://github.com/jeromegamez) accounts.
@@ -100,7 +100,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 #### 💬 Feedback
 
 If you use one of my projects, I'd love to hear from you. Let me know what you
-like and what needs being improved. And if you're a happy user of one or
+like and what can be improved. And if you're a happy user of one or
 many of my projects, please consider
 [becoming a GitHub Sponsor](https://github.com/sponsors/jeromegamez)!
 
