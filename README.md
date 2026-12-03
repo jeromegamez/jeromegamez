@@ -13,7 +13,7 @@ and consider no code base to be unmaintainable 💪🏻.
 My most prolific project is the (unofficial)
 [Firebase Admin SDK for PHP](https://github.com/beste/firebase-php) and its
 related libraries, which are
-[downloaded 2.9M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
+[downloaded 3.1M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
 projects at [BESTE](https://github.com/beste) and my [personal](https://github.com/jeromegamez) accounts.
 
 #### 👷 What I'm currently working on
@@ -57,9 +57,9 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔨 My recent Pull Requests
 
-- [Ignore Phive PHARs and install/cache them in CI](https://github.com/beste/firebase-jwt/pull/27) on [beste/firebase-jwt](https://github.com/beste/firebase-jwt) (today)
-- [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-tokens-php/pull/89) on [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) (1 day ago)
-- [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-php/pull/1168) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 day ago)
+- [Ignore Phive PHARs and install/cache them in CI](https://github.com/beste/firebase-jwt/pull/27) on [beste/firebase-jwt](https://github.com/beste/firebase-jwt) (1 day ago)
+- [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-tokens-php/pull/89) on [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) (2 days ago)
+- [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-php/pull/1168) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
 - [Remove unused internal code, dev dependencies, and stale config](https://github.com/beste/firebase-php/pull/1166) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 - [Add workflow security analysis and migrate to Renovate](https://github.com/beste/laravel-firebase/pull/268) on [beste/laravel-firebase](https://github.com/beste/laravel-firebase) (1 week ago)
 - [Update PHP CI and add workflow security analysis](https://github.com/beste/latlon-geohash-php/pull/24) on [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) (2 weeks ago)
@@ -70,11 +70,11 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### ⭐ Recent Stars
 
-- [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (2 days ago)
+- [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (3 days ago)
 - [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. (1 week ago)
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. (2 weeks ago)
 - [Freika/dawarich](https://github.com/Freika/dawarich) - Your favorite self-hostable alternative to Google Timeline (Google Location History) (3 weeks ago)
-- [adulau/svg-sanitize](https://github.com/adulau/svg-sanitize) - svg-sanitize - restrictive, visual-only SVG sanitizer (4 weeks ago)
+- [adulau/svg-sanitize](https://github.com/adulau/svg-sanitize) - svg-sanitize - restrictive, visual-only SVG sanitizer (1 month ago)
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone (1 month ago)
 - [finamp-app/finamp](https://github.com/finamp-app/finamp) - An open source music player made for Jellyfin (1 month ago)
 - [tinyauthapp/tinyauth](https://github.com/tinyauthapp/tinyauth) - The tiniest OpenID Certified™ authorization and authentication server you have ever seen. (1 month ago)
