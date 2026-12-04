@@ -13,7 +13,7 @@ and consider no code base to be unmaintainable 💪🏻.
 My most prolific project is the (unofficial)
 [Firebase Admin SDK for PHP](https://github.com/beste/firebase-php) and its
 related libraries, which are
-[downloaded 3.1M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
+[downloaded 3M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
 projects at [BESTE](https://github.com/beste) and my [personal](https://github.com/jeromegamez) accounts.
 
 #### 👷 What I'm currently working on
@@ -85,7 +85,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 - [tdomarkas](https://github.com/tdomarkas) (6 months ago)
 - [polidog](https://github.com/polidog) (1 year ago)
-- [notdefine](https://github.com/notdefine) (1 year ago)
+- [notdefine](https://github.com/notdefine) (2 years ago)
 - [exitable](https://github.com/exitable) (2 years ago)
 - [bennyt2](https://github.com/bennyt2) (4 years ago)
 
