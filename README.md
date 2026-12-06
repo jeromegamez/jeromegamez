@@ -44,7 +44,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔭 Latest releases I've contributed to
 
-- [beste/firebase-php](https://github.com/beste/firebase-php) ([8.7.0](https://github.com/beste/firebase-php/releases/tag/8.7.0), 1 week ago) - Unofficial Firebase Admin SDK for PHP
+- [beste/firebase-php](https://github.com/beste/firebase-php) ([8.7.0](https://github.com/beste/firebase-php/releases/tag/8.7.0), 2 weeks ago) - Unofficial Firebase Admin SDK for PHP
 - [beste/psr-testlogger](https://github.com/beste/psr-testlogger) ([1.1.0](https://github.com/beste/psr-testlogger/releases/tag/1.1.0), 2 weeks ago) - PSR-3 compliant test logger for developers who like tests and want to check if their application logs messages as they expect.
 - [beste/php-cs-fixer-config](https://github.com/beste/php-cs-fixer-config) ([3.4.0](https://github.com/beste/php-cs-fixer-config/releases/tag/3.4.0), 2 weeks ago) - PHP CS Fixer Config used in BESTE projects
 - [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) ([1.6.0](https://github.com/beste/latlon-geohash-php/releases/tag/1.6.0), 2 weeks ago) - 🌍 Gustavo Niemeyer's geocoding system
@@ -57,7 +57,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔨 My recent Pull Requests
 
-- [Ignore Phive PHARs and install/cache them in CI](https://github.com/beste/firebase-jwt/pull/27) on [beste/firebase-jwt](https://github.com/beste/firebase-jwt) (3 days ago)
+- [Ignore Phive PHARs and install/cache them in CI](https://github.com/beste/firebase-jwt/pull/27) on [beste/firebase-jwt](https://github.com/beste/firebase-jwt) (4 days ago)
 - [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-tokens-php/pull/89) on [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) (4 days ago)
 - [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-php/pull/1168) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
 - [Remove unused internal code, dev dependencies, and stale config](https://github.com/beste/firebase-php/pull/1166) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
@@ -70,7 +70,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### ⭐ Recent Stars
 
-- [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (5 days ago)
+- [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (6 days ago)
 - [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. (1 week ago)
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. (3 weeks ago)
 - [Freika/dawarich](https://github.com/Freika/dawarich) - Your favorite self-hostable alternative to Google Timeline (Google Location History) (4 weeks ago)
