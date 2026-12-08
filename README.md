@@ -13,18 +13,18 @@ and consider no code base to be unmaintainable 💪🏻.
 My most prolific project is the (unofficial)
 [Firebase Admin SDK for PHP](https://github.com/beste/firebase-php) and its
 related libraries, which are
-[downloaded 2.9M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
+[downloaded 3M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
 projects at [BESTE](https://github.com/beste) and my [personal](https://github.com/jeromegamez) accounts.
 
 #### 👷 What I'm currently working on
 
+- [beste/firebase-bundle](https://github.com/beste/firebase-bundle) - A Symfony Bundle for the Firebase PHP Admin SDK (today)
+- [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (today)
 - [beste/firebase-php](https://github.com/beste/firebase-php) - Unofficial Firebase Admin SDK for PHP (today)
-- [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (5 days ago)
+- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (today)
+- [beste/laravel-firebase](https://github.com/beste/laravel-firebase) - A Laravel package for the Firebase PHP Admin SDK (today)
 - [jeromegamez/cookiecutter-php](https://github.com/jeromegamez/cookiecutter-php) - Cookiecutter template for new PHP projects. (5 days ago)
 - [beste/firebase-jwt](https://github.com/beste/firebase-jwt) - A framework-agnostic PHP library to work with Firebase JSON Web Tokens. (5 days ago)
-- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (5 days ago)
-- [beste/firebase-bundle](https://github.com/beste/firebase-bundle) - A Symfony Bundle for the Firebase PHP Admin SDK (5 days ago)
-- [beste/laravel-firebase](https://github.com/beste/laravel-firebase) - A Laravel package for the Firebase PHP Admin SDK (5 days ago)
 - [beste/gcp-metadata-php](https://github.com/beste/gcp-metadata-php) - Get the metadata from a Google Cloud Platform environment. (5 days ago)
 - [beste/json](https://github.com/beste/json) - A simple JSON helper to decode and encode JSON (5 days ago)
 - [jeromegamez/typed-collection](https://github.com/jeromegamez/typed-collection) - Type-safe collections based on Laravel Collections (5 days ago)
@@ -44,7 +44,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔭 Latest releases I've contributed to
 
-- [beste/firebase-php](https://github.com/beste/firebase-php) ([8.8.0](https://github.com/beste/firebase-php/releases/tag/8.8.0), today) - Unofficial Firebase Admin SDK for PHP
+- [beste/firebase-php](https://github.com/beste/firebase-php) ([8.8.0](https://github.com/beste/firebase-php/releases/tag/8.8.0), 1 day ago) - Unofficial Firebase Admin SDK for PHP
 - [beste/psr-testlogger](https://github.com/beste/psr-testlogger) ([1.1.0](https://github.com/beste/psr-testlogger/releases/tag/1.1.0), 2 weeks ago) - PSR-3 compliant test logger for developers who like tests and want to check if their application logs messages as they expect.
 - [beste/php-cs-fixer-config](https://github.com/beste/php-cs-fixer-config) ([3.4.0](https://github.com/beste/php-cs-fixer-config/releases/tag/3.4.0), 2 weeks ago) - PHP CS Fixer Config used in BESTE projects
 - [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) ([1.6.0](https://github.com/beste/latlon-geohash-php/releases/tag/1.6.0), 2 weeks ago) - 🌍 Gustavo Niemeyer's geocoding system
@@ -57,8 +57,9 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔨 My recent Pull Requests
 
-- [Replace npm firebase-tools install with standalone CLI in CI](https://github.com/beste/firebase-php/pull/1169) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
-- [Ignore Phive PHARs and install/cache them in CI](https://github.com/beste/firebase-jwt/pull/27) on [beste/firebase-jwt](https://github.com/beste/firebase-jwt) (5 days ago)
+- [Document event dispatching, require psr/event-dispatcher, and tighten README](https://github.com/beste/firebase-bundle/pull/89) on [beste/firebase-bundle](https://github.com/beste/firebase-bundle) (today)
+- [Replace npm firebase-tools install with standalone CLI in CI](https://github.com/beste/firebase-php/pull/1169) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 day ago)
+- [Ignore Phive PHARs and install/cache them in CI](https://github.com/beste/firebase-jwt/pull/27) on [beste/firebase-jwt](https://github.com/beste/firebase-jwt) (6 days ago)
 - [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-tokens-php/pull/89) on [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) (6 days ago)
 - [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-php/pull/1168) on [beste/firebase-php](https://github.com/beste/firebase-php) (6 days ago)
 - [Remove unused internal code, dev dependencies, and stale config](https://github.com/beste/firebase-php/pull/1166) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
@@ -66,7 +67,6 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 - [Update PHP CI and add workflow security analysis](https://github.com/beste/latlon-geohash-php/pull/24) on [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) (2 weeks ago)
 - [Add shared Renovate and GitHub Actions security configuration](https://github.com/beste/kirby-plainkit/pull/2) on [beste/kirby-plainkit](https://github.com/beste/kirby-plainkit) (2 weeks ago)
 - [Add PHP 8.6 CI and workflow security checks](https://github.com/beste/psr-testlogger/pull/3) on [beste/psr-testlogger](https://github.com/beste/psr-testlogger) (2 weeks ago)
-- [Add PHP 8.6 CI and workflow security analysis](https://github.com/beste/php-cs-fixer-config/pull/3) on [beste/php-cs-fixer-config](https://github.com/beste/php-cs-fixer-config) (2 weeks ago)
 
 #### ⭐ Recent Stars
 
