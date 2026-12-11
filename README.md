@@ -70,7 +70,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### ⭐ Recent Stars
 
-- [wr/mojito](https://github.com/wr/mojito) - Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS (1 day ago)
+- [wr/mojito](https://github.com/wr/mojito) - Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS (2 days ago)
 - [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (1 week ago)
 - [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. (2 weeks ago)
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. (4 weeks ago)
