@@ -44,12 +44,12 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔭 Latest releases I've contributed to
 
-- [beste/firebase-php](https://github.com/beste/firebase-php) ([8.8.0](https://github.com/beste/firebase-php/releases/tag/8.8.0), 4 days ago) - Unofficial Firebase Admin SDK for PHP
-- [beste/psr-testlogger](https://github.com/beste/psr-testlogger) ([1.1.0](https://github.com/beste/psr-testlogger/releases/tag/1.1.0), 2 weeks ago) - PSR-3 compliant test logger for developers who like tests and want to check if their application logs messages as they expect.
-- [beste/php-cs-fixer-config](https://github.com/beste/php-cs-fixer-config) ([3.4.0](https://github.com/beste/php-cs-fixer-config/releases/tag/3.4.0), 2 weeks ago) - PHP CS Fixer Config used in BESTE projects
-- [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) ([1.6.0](https://github.com/beste/latlon-geohash-php/releases/tag/1.6.0), 2 weeks ago) - 🌍 Gustavo Niemeyer's geocoding system
-- [beste/gcp-metadata-php](https://github.com/beste/gcp-metadata-php) ([1.5.0](https://github.com/beste/gcp-metadata-php/releases/tag/1.5.0), 2 weeks ago) - Get the metadata from a Google Cloud Platform environment.
-- [beste/laravel-firebase](https://github.com/beste/laravel-firebase) ([7.3.0](https://github.com/beste/laravel-firebase/releases/tag/7.3.0), 2 weeks ago) - A Laravel package for the Firebase PHP Admin SDK
+- [beste/firebase-php](https://github.com/beste/firebase-php) ([8.8.0](https://github.com/beste/firebase-php/releases/tag/8.8.0), 5 days ago) - Unofficial Firebase Admin SDK for PHP
+- [beste/psr-testlogger](https://github.com/beste/psr-testlogger) ([1.1.0](https://github.com/beste/psr-testlogger/releases/tag/1.1.0), 3 weeks ago) - PSR-3 compliant test logger for developers who like tests and want to check if their application logs messages as they expect.
+- [beste/php-cs-fixer-config](https://github.com/beste/php-cs-fixer-config) ([3.4.0](https://github.com/beste/php-cs-fixer-config/releases/tag/3.4.0), 3 weeks ago) - PHP CS Fixer Config used in BESTE projects
+- [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) ([1.6.0](https://github.com/beste/latlon-geohash-php/releases/tag/1.6.0), 3 weeks ago) - 🌍 Gustavo Niemeyer's geocoding system
+- [beste/gcp-metadata-php](https://github.com/beste/gcp-metadata-php) ([1.5.0](https://github.com/beste/gcp-metadata-php/releases/tag/1.5.0), 3 weeks ago) - Get the metadata from a Google Cloud Platform environment.
+- [beste/laravel-firebase](https://github.com/beste/laravel-firebase) ([7.3.0](https://github.com/beste/laravel-firebase/releases/tag/7.3.0), 3 weeks ago) - A Laravel package for the Firebase PHP Admin SDK
 - [beste/firebase-bundle](https://github.com/beste/firebase-bundle) ([6.2.0](https://github.com/beste/firebase-bundle/releases/tag/6.2.0), 3 weeks ago) - A Symfony Bundle for the Firebase PHP Admin SDK
 - [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) ([5.6.2](https://github.com/beste/firebase-tokens-php/releases/tag/5.6.2), 2 months ago) - A PHP library to work with Firebase tokens
 - [beste/clock](https://github.com/beste/clock) ([4.0.0](https://github.com/beste/clock/releases/tag/4.0.0), 3 months ago) - ⏱ A collection of Clock implementations.
@@ -57,15 +57,15 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔨 My recent Pull Requests
 
-- [Introduce mutation testing with Infection](https://github.com/beste/firebase-php/pull/1173) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 day ago)
-- [Refactor integration test suite for speed and smaller footprint](https://github.com/beste/firebase-php/pull/1172) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 day ago)
-- [Document event dispatching, require psr/event-dispatcher, and tighten README](https://github.com/beste/firebase-bundle/pull/89) on [beste/firebase-bundle](https://github.com/beste/firebase-bundle) (3 days ago)
-- [Replace npm firebase-tools install with standalone CLI in CI](https://github.com/beste/firebase-php/pull/1169) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
+- [Introduce mutation testing with Infection](https://github.com/beste/firebase-php/pull/1173) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
+- [Refactor integration test suite for speed and smaller footprint](https://github.com/beste/firebase-php/pull/1172) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
+- [Document event dispatching, require psr/event-dispatcher, and tighten README](https://github.com/beste/firebase-bundle/pull/89) on [beste/firebase-bundle](https://github.com/beste/firebase-bundle) (4 days ago)
+- [Replace npm firebase-tools install with standalone CLI in CI](https://github.com/beste/firebase-php/pull/1169) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
 - [Ignore Phive PHARs and install/cache them in CI](https://github.com/beste/firebase-jwt/pull/27) on [beste/firebase-jwt](https://github.com/beste/firebase-jwt) (1 week ago)
 - [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-tokens-php/pull/89) on [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) (1 week ago)
 - [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-php/pull/1168) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 - [Remove unused internal code, dev dependencies, and stale config](https://github.com/beste/firebase-php/pull/1166) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 weeks ago)
-- [Add workflow security analysis and migrate to Renovate](https://github.com/beste/laravel-firebase/pull/268) on [beste/laravel-firebase](https://github.com/beste/laravel-firebase) (2 weeks ago)
+- [Add workflow security analysis and migrate to Renovate](https://github.com/beste/laravel-firebase/pull/268) on [beste/laravel-firebase](https://github.com/beste/laravel-firebase) (3 weeks ago)
 - [Update PHP CI and add workflow security analysis](https://github.com/beste/latlon-geohash-php/pull/24) on [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) (3 weeks ago)
 
 #### ⭐ Recent Stars
