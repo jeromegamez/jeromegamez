@@ -13,7 +13,7 @@ and consider no code base to be unmaintainable 💪🏻.
 My most prolific project is the (unofficial)
 [Firebase Admin SDK for PHP](https://github.com/beste/firebase-php) and its
 related libraries, which are
-[downloaded 3.1M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
+[downloaded 3.2M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
 projects at [BESTE](https://github.com/beste) and my [personal](https://github.com/jeromegamez) accounts.
 
 #### 👷 What I'm currently working on
@@ -71,7 +71,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 #### ⭐ Recent Stars
 
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (1 day ago)
-- [wr/mojito](https://github.com/wr/mojito) - Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS (5 days ago)
+- [wr/mojito](https://github.com/wr/mojito) - Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS (6 days ago)
 - [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (2 weeks ago)
 - [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. (2 weeks ago)
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. (1 month ago)
