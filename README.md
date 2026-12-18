@@ -57,6 +57,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔨 My recent Pull Requests
 
+- [Simplify codebase across components and raise mutation score](https://github.com/beste/firebase-php/pull/1175) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
 - [Introduce mutation testing with Infection](https://github.com/beste/firebase-php/pull/1173) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 - [Refactor integration test suite for speed and smaller footprint](https://github.com/beste/firebase-php/pull/1172) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 - [Document event dispatching, require psr/event-dispatcher, and tighten README](https://github.com/beste/firebase-bundle/pull/89) on [beste/firebase-bundle](https://github.com/beste/firebase-bundle) (1 week ago)
@@ -66,11 +67,10 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 - [Stop tracking Phive PHARs and cache them in CI](https://github.com/beste/firebase-php/pull/1168) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 weeks ago)
 - [Remove unused internal code, dev dependencies, and stale config](https://github.com/beste/firebase-php/pull/1166) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 weeks ago)
 - [Add workflow security analysis and migrate to Renovate](https://github.com/beste/laravel-firebase/pull/268) on [beste/laravel-firebase](https://github.com/beste/laravel-firebase) (3 weeks ago)
-- [Update PHP CI and add workflow security analysis](https://github.com/beste/latlon-geohash-php/pull/24) on [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) (4 weeks ago)
 
 #### ⭐ Recent Stars
 
-- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (3 days ago)
+- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (4 days ago)
 - [wr/mojito](https://github.com/wr/mojito) - Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS (1 week ago)
 - [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (2 weeks ago)
 - [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. (3 weeks ago)
