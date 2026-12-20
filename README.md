@@ -13,7 +13,7 @@ and consider no code base to be unmaintainable 💪🏻.
 My most prolific project is the (unofficial)
 [Firebase Admin SDK for PHP](https://github.com/beste/firebase-php) and its
 related libraries, which are
-[downloaded 3.1M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
+[downloaded 3M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
 projects at [BESTE](https://github.com/beste) and my [personal](https://github.com/jeromegamez) accounts.
 
 #### 👷 What I'm currently working on
@@ -21,7 +21,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 - [beste/firebase-php](https://github.com/beste/firebase-php) - Unofficial Firebase Admin SDK for PHP (today)
 - [jeromegamez/cookiecutter-php](https://github.com/jeromegamez/cookiecutter-php) - Cookiecutter template for new PHP projects. (today)
 - [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (today)
-- [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (1 day ago)
+- [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (2 days ago)
 - [beste/firebase-bundle](https://github.com/beste/firebase-bundle) - A Symfony Bundle for the Firebase PHP Admin SDK (1 week ago)
 - [beste/laravel-firebase](https://github.com/beste/laravel-firebase) - A Laravel package for the Firebase PHP Admin SDK (1 week ago)
 - [beste/firebase-jwt](https://github.com/beste/firebase-jwt) - A framework-agnostic PHP library to work with Firebase JSON Web Tokens. (2 weeks ago)
@@ -61,7 +61,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 - [Check for unused Composer dependencies locally and in CI](https://github.com/beste/firebase-php/pull/1179) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
 - [Make Codecov patch status informational and quiet PR comments](https://github.com/beste/firebase-php/pull/1178) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
 - [Simplify Valinor setup using native 2.8 normalization](https://github.com/beste/firebase-php/pull/1177) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
-- [Simplify HTTP error handling, date/Valinor helpers, and factory cloning](https://github.com/beste/firebase-php/pull/1176) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
+- [Simplify HTTP error handling, date/Valinor helpers, and factory cloning](https://github.com/beste/firebase-php/pull/1176) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 day ago)
 - [Simplify SDK internals and harden validation](https://github.com/beste/firebase-php/pull/1175) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
 - [Introduce mutation testing with Infection](https://github.com/beste/firebase-php/pull/1173) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 - [Refactor integration test suite for speed and smaller footprint](https://github.com/beste/firebase-php/pull/1172) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
