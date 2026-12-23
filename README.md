@@ -19,15 +19,15 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 #### 👷 What I'm currently working on
 
 - [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (today)
-- [beste/.github](https://github.com/beste/.github) (today)
-- [beste/firebase-php](https://github.com/beste/firebase-php) - Unofficial Firebase Admin SDK for PHP (1 day ago)
-- [jeromegamez/cookiecutter-php](https://github.com/jeromegamez/cookiecutter-php) - Cookiecutter template for new PHP projects. (2 days ago)
-- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (2 days ago)
+- [beste/firebase-php](https://github.com/beste/firebase-php) - Unofficial Firebase Admin SDK for PHP (today)
+- [beste/.github](https://github.com/beste/.github) (1 day ago)
+- [jeromegamez/cookiecutter-php](https://github.com/jeromegamez/cookiecutter-php) - Cookiecutter template for new PHP projects. (3 days ago)
+- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (3 days ago)
 - [beste/firebase-bundle](https://github.com/beste/firebase-bundle) - A Symfony Bundle for the Firebase PHP Admin SDK (2 weeks ago)
 - [beste/laravel-firebase](https://github.com/beste/laravel-firebase) - A Laravel package for the Firebase PHP Admin SDK (2 weeks ago)
-- [beste/firebase-jwt](https://github.com/beste/firebase-jwt) - A framework-agnostic PHP library to work with Firebase JSON Web Tokens. (2 weeks ago)
-- [beste/gcp-metadata-php](https://github.com/beste/gcp-metadata-php) - Get the metadata from a Google Cloud Platform environment. (2 weeks ago)
-- [beste/json](https://github.com/beste/json) - A simple JSON helper to decode and encode JSON (2 weeks ago)
+- [beste/firebase-jwt](https://github.com/beste/firebase-jwt) - A framework-agnostic PHP library to work with Firebase JSON Web Tokens. (3 weeks ago)
+- [beste/gcp-metadata-php](https://github.com/beste/gcp-metadata-php) - Get the metadata from a Google Cloud Platform environment. (3 weeks ago)
+- [beste/json](https://github.com/beste/json) - A simple JSON helper to decode and encode JSON (3 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -57,16 +57,16 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔨 My recent Pull Requests
 
+- [Harden Cloud Messaging validation, error handling, and topic batching](https://github.com/beste/firebase-php/pull/1189) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
+- [Switch remaining CI coverage jobs from Xdebug to PCOV](https://github.com/beste/firebase-php/pull/1188) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
 - [Harden Realtime Database client, simplify queries, and drop JMESPath](https://github.com/beste/firebase-php/pull/1186) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 day ago)
-- [Add always-run CI Gate job for required status checks](https://github.com/beste/firebase-php/pull/1184) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 day ago)
+- [Add always-run CI Gate job for required status checks](https://github.com/beste/firebase-php/pull/1184) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
 - [Harden Remote Config validation and simplify client](https://github.com/beste/firebase-php/pull/1183) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
 - [Speed up mutation testing with PCOV and PR diff scoping](https://github.com/beste/firebase-php/pull/1182) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
 - [Simplify App Check client and protect token traces](https://github.com/beste/firebase-php/pull/1181) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
 - [Align Auth emulator host validation with firebase-tokens 5.7.0](https://github.com/beste/firebase-php/pull/1180) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
 - [Check for unused Composer dependencies locally and in CI](https://github.com/beste/firebase-php/pull/1179) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
 - [Make Codecov patch status informational and quiet PR comments](https://github.com/beste/firebase-php/pull/1178) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
-- [Simplify Valinor setup using native 2.8 normalization](https://github.com/beste/firebase-php/pull/1177) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
-- [Simplify HTTP error handling, date/Valinor helpers, and factory cloning](https://github.com/beste/firebase-php/pull/1176) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
 
 #### ⭐ Recent Stars
 
