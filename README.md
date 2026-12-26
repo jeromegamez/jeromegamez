@@ -13,7 +13,7 @@ and consider no code base to be unmaintainable 💪🏻.
 My most prolific project is the (unofficial)
 [Firebase Admin SDK for PHP](https://github.com/beste/firebase-php) and its
 related libraries, which are
-[downloaded 3.1M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
+[downloaded 3.2M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
 projects at [BESTE](https://github.com/beste) and my [personal](https://github.com/jeromegamez) accounts.
 
 #### 👷 What I'm currently working on
@@ -44,7 +44,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔭 Latest releases I've contributed to
 
-- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) ([5.7.0](https://github.com/beste/firebase-tokens-php/releases/tag/5.7.0), 5 days ago) - A PHP library to work with Firebase tokens
+- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) ([5.7.0](https://github.com/beste/firebase-tokens-php/releases/tag/5.7.0), 6 days ago) - A PHP library to work with Firebase tokens
 - [beste/firebase-php](https://github.com/beste/firebase-php) ([8.8.0](https://github.com/beste/firebase-php/releases/tag/8.8.0), 2 weeks ago) - Unofficial Firebase Admin SDK for PHP
 - [beste/psr-testlogger](https://github.com/beste/psr-testlogger) ([1.1.0](https://github.com/beste/psr-testlogger/releases/tag/1.1.0), 1 month ago) - PSR-3 compliant test logger for developers who like tests and want to check if their application logs messages as they expect.
 - [beste/php-cs-fixer-config](https://github.com/beste/php-cs-fixer-config) ([3.4.0](https://github.com/beste/php-cs-fixer-config/releases/tag/3.4.0), 1 month ago) - PHP CS Fixer Config used in BESTE projects
@@ -59,14 +59,14 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 - [Harden Cloud Messaging validation, error handling, and topic batching](https://github.com/beste/firebase-php/pull/1189) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
 - [Switch remaining CI coverage jobs from Xdebug to PCOV](https://github.com/beste/firebase-php/pull/1188) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
-- [Harden Realtime Database client, simplify queries, and drop JMESPath](https://github.com/beste/firebase-php/pull/1186) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
+- [Harden Realtime Database client, simplify queries, and drop JMESPath](https://github.com/beste/firebase-php/pull/1186) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
 - [Add always-run CI Gate job for required status checks](https://github.com/beste/firebase-php/pull/1184) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
-- [Harden Remote Config validation and simplify client](https://github.com/beste/firebase-php/pull/1183) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
-- [Speed up mutation testing with PCOV and PR diff scoping](https://github.com/beste/firebase-php/pull/1182) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
-- [Simplify App Check client and protect token traces](https://github.com/beste/firebase-php/pull/1181) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
-- [Align Auth emulator host validation with firebase-tokens 5.7.0](https://github.com/beste/firebase-php/pull/1180) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
-- [Check for unused Composer dependencies locally and in CI](https://github.com/beste/firebase-php/pull/1179) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
-- [Make Codecov patch status informational and quiet PR comments](https://github.com/beste/firebase-php/pull/1178) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
+- [Harden Remote Config validation and simplify client](https://github.com/beste/firebase-php/pull/1183) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
+- [Speed up mutation testing with PCOV and PR diff scoping](https://github.com/beste/firebase-php/pull/1182) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
+- [Simplify App Check client and protect token traces](https://github.com/beste/firebase-php/pull/1181) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
+- [Align Auth emulator host validation with firebase-tokens 5.7.0](https://github.com/beste/firebase-php/pull/1180) on [beste/firebase-php](https://github.com/beste/firebase-php) (6 days ago)
+- [Check for unused Composer dependencies locally and in CI](https://github.com/beste/firebase-php/pull/1179) on [beste/firebase-php](https://github.com/beste/firebase-php) (6 days ago)
+- [Make Codecov patch status informational and quiet PR comments](https://github.com/beste/firebase-php/pull/1178) on [beste/firebase-php](https://github.com/beste/firebase-php) (6 days ago)
 
 #### ⭐ Recent Stars
 
