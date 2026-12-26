@@ -13,16 +13,16 @@ and consider no code base to be unmaintainable 💪🏻.
 My most prolific project is the (unofficial)
 [Firebase Admin SDK for PHP](https://github.com/beste/firebase-php) and its
 related libraries, which are
-[downloaded 3.2M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
+[downloaded 3.1M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
 projects at [BESTE](https://github.com/beste) and my [personal](https://github.com/jeromegamez) accounts.
 
 #### 👷 What I'm currently working on
 
-- [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (2 days ago)
-- [beste/firebase-php](https://github.com/beste/firebase-php) - Unofficial Firebase Admin SDK for PHP (2 days ago)
-- [beste/.github](https://github.com/beste/.github) (3 days ago)
-- [jeromegamez/cookiecutter-php](https://github.com/jeromegamez/cookiecutter-php) - Cookiecutter template for new PHP projects. (5 days ago)
-- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (5 days ago)
+- [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (3 days ago)
+- [beste/firebase-php](https://github.com/beste/firebase-php) - Unofficial Firebase Admin SDK for PHP (3 days ago)
+- [beste/.github](https://github.com/beste/.github) (4 days ago)
+- [jeromegamez/cookiecutter-php](https://github.com/jeromegamez/cookiecutter-php) - Cookiecutter template for new PHP projects. (6 days ago)
+- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (6 days ago)
 - [beste/firebase-bundle](https://github.com/beste/firebase-bundle) - A Symfony Bundle for the Firebase PHP Admin SDK (2 weeks ago)
 - [beste/laravel-firebase](https://github.com/beste/laravel-firebase) - A Laravel package for the Firebase PHP Admin SDK (2 weeks ago)
 - [beste/firebase-jwt](https://github.com/beste/firebase-jwt) - A framework-agnostic PHP library to work with Firebase JSON Web Tokens. (3 weeks ago)
@@ -57,10 +57,10 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔨 My recent Pull Requests
 
-- [Harden Cloud Messaging validation, error handling, and topic batching](https://github.com/beste/firebase-php/pull/1189) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
-- [Switch remaining CI coverage jobs from Xdebug to PCOV](https://github.com/beste/firebase-php/pull/1188) on [beste/firebase-php](https://github.com/beste/firebase-php) (2 days ago)
+- [Harden Cloud Messaging validation, error handling, and topic batching](https://github.com/beste/firebase-php/pull/1189) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
+- [Switch remaining CI coverage jobs from Xdebug to PCOV](https://github.com/beste/firebase-php/pull/1188) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
 - [Harden Realtime Database client, simplify queries, and drop JMESPath](https://github.com/beste/firebase-php/pull/1186) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
-- [Add always-run CI Gate job for required status checks](https://github.com/beste/firebase-php/pull/1184) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
+- [Add always-run CI Gate job for required status checks](https://github.com/beste/firebase-php/pull/1184) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
 - [Harden Remote Config validation and simplify client](https://github.com/beste/firebase-php/pull/1183) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
 - [Speed up mutation testing with PCOV and PR diff scoping](https://github.com/beste/firebase-php/pull/1182) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
 - [Simplify App Check client and protect token traces](https://github.com/beste/firebase-php/pull/1181) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
