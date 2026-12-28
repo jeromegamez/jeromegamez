@@ -13,7 +13,7 @@ and consider no code base to be unmaintainable 💪🏻.
 My most prolific project is the (unofficial)
 [Firebase Admin SDK for PHP](https://github.com/beste/firebase-php) and its
 related libraries, which are
-[downloaded 3M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
+[downloaded 3.1M+ times a month](https://packagist.org/packages/kreait/firebase-php/stats), but I also publish and maintain many more Open Source
 projects at [BESTE](https://github.com/beste) and my [personal](https://github.com/jeromegamez) accounts.
 
 #### 👷 What I'm currently working on
@@ -45,7 +45,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 #### 🔭 Latest releases I've contributed to
 
 - [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) ([5.7.0](https://github.com/beste/firebase-tokens-php/releases/tag/5.7.0), 1 week ago) - A PHP library to work with Firebase tokens
-- [beste/firebase-php](https://github.com/beste/firebase-php) ([8.8.0](https://github.com/beste/firebase-php/releases/tag/8.8.0), 2 weeks ago) - Unofficial Firebase Admin SDK for PHP
+- [beste/firebase-php](https://github.com/beste/firebase-php) ([8.8.0](https://github.com/beste/firebase-php/releases/tag/8.8.0), 3 weeks ago) - Unofficial Firebase Admin SDK for PHP
 - [beste/psr-testlogger](https://github.com/beste/psr-testlogger) ([1.1.0](https://github.com/beste/psr-testlogger/releases/tag/1.1.0), 1 month ago) - PSR-3 compliant test logger for developers who like tests and want to check if their application logs messages as they expect.
 - [beste/php-cs-fixer-config](https://github.com/beste/php-cs-fixer-config) ([3.4.0](https://github.com/beste/php-cs-fixer-config/releases/tag/3.4.0), 1 month ago) - PHP CS Fixer Config used in BESTE projects
 - [beste/latlon-geohash-php](https://github.com/beste/latlon-geohash-php) ([1.6.0](https://github.com/beste/latlon-geohash-php/releases/tag/1.6.0), 1 month ago) - 🌍 Gustavo Niemeyer's geocoding system
@@ -60,26 +60,26 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 - [Fix Remote Config default handling, redirects, and version lookup](https://github.com/beste/firebase-php/pull/1190) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
 - [Harden Cloud Messaging validation, error handling, and topic batching](https://github.com/beste/firebase-php/pull/1189) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
 - [Switch remaining CI coverage jobs from Xdebug to PCOV](https://github.com/beste/firebase-php/pull/1188) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
-- [Harden Realtime Database client, simplify queries, and drop JMESPath](https://github.com/beste/firebase-php/pull/1186) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
+- [Harden Realtime Database client, simplify queries, and drop JMESPath](https://github.com/beste/firebase-php/pull/1186) on [beste/firebase-php](https://github.com/beste/firebase-php) (6 days ago)
 - [Add always-run CI Gate job for required status checks](https://github.com/beste/firebase-php/pull/1184) on [beste/firebase-php](https://github.com/beste/firebase-php) (6 days ago)
-- [Harden Remote Config validation and simplify client](https://github.com/beste/firebase-php/pull/1183) on [beste/firebase-php](https://github.com/beste/firebase-php) (6 days ago)
-- [Speed up mutation testing with PCOV and PR diff scoping](https://github.com/beste/firebase-php/pull/1182) on [beste/firebase-php](https://github.com/beste/firebase-php) (6 days ago)
-- [Simplify App Check client and protect token traces](https://github.com/beste/firebase-php/pull/1181) on [beste/firebase-php](https://github.com/beste/firebase-php) (6 days ago)
+- [Harden Remote Config validation and simplify client](https://github.com/beste/firebase-php/pull/1183) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
+- [Speed up mutation testing with PCOV and PR diff scoping](https://github.com/beste/firebase-php/pull/1182) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
+- [Simplify App Check client and protect token traces](https://github.com/beste/firebase-php/pull/1181) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 - [Align Auth emulator host validation with firebase-tokens 5.7.0](https://github.com/beste/firebase-php/pull/1180) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 - [Check for unused Composer dependencies locally and in CI](https://github.com/beste/firebase-php/pull/1179) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 
 #### ⭐ Recent Stars
 
+- [TuguiDragos/Peel](https://github.com/TuguiDragos/Peel) - A Mac uninstaller that shows its work (today)
 - [vinta/awesome-python](https://github.com/vinta/awesome-python) - The definitive list that answers "I want to do X in Python, which tool should I use?" (5 days ago)
-- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (1 week ago)
+- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (2 weeks ago)
 - [wr/mojito](https://github.com/wr/mojito) - Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS (2 weeks ago)
-- [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (3 weeks ago)
+- [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (4 weeks ago)
 - [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. (1 month ago)
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. (1 month ago)
 - [Freika/dawarich](https://github.com/Freika/dawarich) - Your favorite self-hostable alternative to Google Timeline (Google Location History) (1 month ago)
 - [adulau/svg-sanitize](https://github.com/adulau/svg-sanitize) - svg-sanitize - restrictive, visual-only SVG sanitizer (1 month ago)
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone (1 month ago)
-- [finamp-app/finamp](https://github.com/finamp-app/finamp) - An open source music player made for Jellyfin (1 month ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
