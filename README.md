@@ -18,11 +18,11 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 👷 What I'm currently working on
 
+- [beste/firebase-php](https://github.com/beste/firebase-php) - Unofficial Firebase Admin SDK for PHP (today)
+- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (today)
 - [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (today)
-- [beste/firebase-php](https://github.com/beste/firebase-php) - Unofficial Firebase Admin SDK for PHP (5 days ago)
 - [beste/.github](https://github.com/beste/.github) (6 days ago)
 - [jeromegamez/cookiecutter-php](https://github.com/jeromegamez/cookiecutter-php) - Cookiecutter template for new PHP projects. (1 week ago)
-- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (1 week ago)
 - [beste/firebase-bundle](https://github.com/beste/firebase-bundle) - A Symfony Bundle for the Firebase PHP Admin SDK (2 weeks ago)
 - [beste/laravel-firebase](https://github.com/beste/laravel-firebase) - A Laravel package for the Firebase PHP Admin SDK (3 weeks ago)
 - [beste/firebase-jwt](https://github.com/beste/firebase-jwt) - A framework-agnostic PHP library to work with Firebase JSON Web Tokens. (3 weeks ago)
@@ -44,7 +44,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔭 Latest releases I've contributed to
 
-- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) ([5.7.0](https://github.com/beste/firebase-tokens-php/releases/tag/5.7.0), 1 week ago) - A PHP library to work with Firebase tokens
+- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) ([5.8.0](https://github.com/beste/firebase-tokens-php/releases/tag/5.8.0), today) - A PHP library to work with Firebase tokens
 - [beste/firebase-php](https://github.com/beste/firebase-php) ([8.8.0](https://github.com/beste/firebase-php/releases/tag/8.8.0), 3 weeks ago) - Unofficial Firebase Admin SDK for PHP
 - [beste/psr-testlogger](https://github.com/beste/psr-testlogger) ([1.1.0](https://github.com/beste/psr-testlogger/releases/tag/1.1.0), 1 month ago) - PSR-3 compliant test logger for developers who like tests and want to check if their application logs messages as they expect.
 - [beste/php-cs-fixer-config](https://github.com/beste/php-cs-fixer-config) ([3.4.0](https://github.com/beste/php-cs-fixer-config/releases/tag/3.4.0), 1 month ago) - PHP CS Fixer Config used in BESTE projects
@@ -57,20 +57,20 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔨 My recent Pull Requests
 
+- [Simplify IP validation in Util with filter_var](https://github.com/beste/firebase-tokens-php/pull/91) on [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) (today)
+- [Harden Factory, Valinor Source, DT, and core HTTP helpers](https://github.com/beste/firebase-php/pull/1193) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
+- [Fix Realtime Database transaction ETags, redirects, sorting, and update encoding](https://github.com/beste/firebase-php/pull/1192) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
+- [Harden App Check token verification, redirects, and pagination](https://github.com/beste/firebase-php/pull/1191) on [beste/firebase-php](https://github.com/beste/firebase-php) (today)
 - [Fix Remote Config default handling, redirects, and version lookup](https://github.com/beste/firebase-php/pull/1190) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 day ago)
 - [Harden Cloud Messaging validation, error handling, and topic batching](https://github.com/beste/firebase-php/pull/1189) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
 - [Switch remaining CI coverage jobs from Xdebug to PCOV](https://github.com/beste/firebase-php/pull/1188) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
-- [Harden Realtime Database client, simplify queries, and drop JMESPath](https://github.com/beste/firebase-php/pull/1186) on [beste/firebase-php](https://github.com/beste/firebase-php) (6 days ago)
+- [Harden Realtime Database client, simplify queries, and drop JMESPath](https://github.com/beste/firebase-php/pull/1186) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 - [Add always-run CI Gate job for required status checks](https://github.com/beste/firebase-php/pull/1184) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 - [Harden Remote Config validation and simplify client](https://github.com/beste/firebase-php/pull/1183) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
-- [Speed up mutation testing with PCOV and PR diff scoping](https://github.com/beste/firebase-php/pull/1182) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
-- [Simplify App Check client and protect token traces](https://github.com/beste/firebase-php/pull/1181) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
-- [Align Auth emulator host validation with firebase-tokens 5.7.0](https://github.com/beste/firebase-php/pull/1180) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
-- [Check for unused Composer dependencies locally and in CI](https://github.com/beste/firebase-php/pull/1179) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 
 #### ⭐ Recent Stars
 
-- [TuguiDragos/Peel](https://github.com/TuguiDragos/Peel) - A Mac uninstaller that shows its work (today)
+- [TuguiDragos/Peel](https://github.com/TuguiDragos/Peel) - A Mac uninstaller that shows its work (1 day ago)
 - [vinta/awesome-python](https://github.com/vinta/awesome-python) - The definitive list that answers "I want to do X in Python, which tool should I use?" (6 days ago)
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (2 weeks ago)
 - [wr/mojito](https://github.com/wr/mojito) - Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS (2 weeks ago)
