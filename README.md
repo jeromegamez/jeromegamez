@@ -73,7 +73,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 - [TuguiDragos/Peel](https://github.com/TuguiDragos/Peel) - A Mac uninstaller that shows its work (2 days ago)
 - [vinta/awesome-python](https://github.com/vinta/awesome-python) - The definitive list that answers "I want to do X in Python, which tool should I use?" (1 week ago)
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (2 weeks ago)
-- [wr/mojito](https://github.com/wr/mojito) - Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS (2 weeks ago)
+- [wr/mojito](https://github.com/wr/mojito) - Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS (3 weeks ago)
 - [pixelunioneu/immich-archiver](https://github.com/pixelunioneu/immich-archiver) (1 month ago)
 - [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. (1 month ago)
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. (1 month ago)
