@@ -18,7 +18,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 👷 What I'm currently working on
 
-- [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (2 days ago)
+- [jeromegamez/dotfiles](https://github.com/jeromegamez/dotfiles) - My dotfiles, managed with https://chezmoi.io. (today)
 - [beste/firebase-php](https://github.com/beste/firebase-php) - Unofficial Firebase Admin SDK for PHP (2 days ago)
 - [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) - A PHP library to work with Firebase tokens (3 days ago)
 - [beste/.github](https://github.com/beste/.github) (1 week ago)
@@ -44,7 +44,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔭 Latest releases I've contributed to
 
-- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) ([5.8.0](https://github.com/beste/firebase-tokens-php/releases/tag/5.8.0), 3 days ago) - A PHP library to work with Firebase tokens
+- [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) ([5.8.0](https://github.com/beste/firebase-tokens-php/releases/tag/5.8.0), 4 days ago) - A PHP library to work with Firebase tokens
 - [beste/firebase-php](https://github.com/beste/firebase-php) ([8.8.0](https://github.com/beste/firebase-php/releases/tag/8.8.0), 3 weeks ago) - Unofficial Firebase Admin SDK for PHP
 - [beste/psr-testlogger](https://github.com/beste/psr-testlogger) ([1.1.0](https://github.com/beste/psr-testlogger/releases/tag/1.1.0), 1 month ago) - PSR-3 compliant test logger for developers who like tests and want to check if their application logs messages as they expect.
 - [beste/php-cs-fixer-config](https://github.com/beste/php-cs-fixer-config) ([3.4.0](https://github.com/beste/php-cs-fixer-config/releases/tag/3.4.0), 1 month ago) - PHP CS Fixer Config used in BESTE projects
@@ -57,10 +57,10 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### 🔨 My recent Pull Requests
 
-- [Simplify IP validation in Util with filter_var](https://github.com/beste/firebase-tokens-php/pull/91) on [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) (3 days ago)
-- [Harden Factory, Valinor Source, DT, and core HTTP helpers](https://github.com/beste/firebase-php/pull/1193) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
-- [Fix Realtime Database transaction ETags, redirects, sorting, and update encoding](https://github.com/beste/firebase-php/pull/1192) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
-- [Harden App Check token verification, redirects, and pagination](https://github.com/beste/firebase-php/pull/1191) on [beste/firebase-php](https://github.com/beste/firebase-php) (3 days ago)
+- [Simplify IP validation in Util with filter_var](https://github.com/beste/firebase-tokens-php/pull/91) on [beste/firebase-tokens-php](https://github.com/beste/firebase-tokens-php) (4 days ago)
+- [Harden Factory, Valinor Source, DT, and core HTTP helpers](https://github.com/beste/firebase-php/pull/1193) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
+- [Fix Realtime Database transaction ETags, redirects, sorting, and update encoding](https://github.com/beste/firebase-php/pull/1192) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
+- [Harden App Check token verification, redirects, and pagination](https://github.com/beste/firebase-php/pull/1191) on [beste/firebase-php](https://github.com/beste/firebase-php) (4 days ago)
 - [Fix Remote Config default handling, redirects, and version lookup](https://github.com/beste/firebase-php/pull/1190) on [beste/firebase-php](https://github.com/beste/firebase-php) (5 days ago)
 - [Harden Cloud Messaging validation, error handling, and topic batching](https://github.com/beste/firebase-php/pull/1189) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
 - [Switch remaining CI coverage jobs from Xdebug to PCOV](https://github.com/beste/firebase-php/pull/1188) on [beste/firebase-php](https://github.com/beste/firebase-php) (1 week ago)
@@ -70,7 +70,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 
 #### ⭐ Recent Stars
 
-- [TuguiDragos/Peel](https://github.com/TuguiDragos/Peel) - A Mac uninstaller that shows its work (4 days ago)
+- [TuguiDragos/Peel](https://github.com/TuguiDragos/Peel) - A Mac uninstaller that shows its work (5 days ago)
 - [vinta/awesome-python](https://github.com/vinta/awesome-python) - The definitive list that answers "I want to do X in Python, which tool should I use?" (1 week ago)
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (2 weeks ago)
 - [wr/mojito](https://github.com/wr/mojito) - Type :emoji:, ::symbol::, and :::gif::: shortcodes anywhere on macOS (3 weeks ago)
@@ -78,7 +78,7 @@ projects at [BESTE](https://github.com/beste) and my [personal](https://github.c
 - [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. (1 month ago)
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. (1 month ago)
 - [Freika/dawarich](https://github.com/Freika/dawarich) - Your favorite self-hostable alternative to Google Timeline (Google Location History) (1 month ago)
-- [adulau/svg-sanitize](https://github.com/adulau/svg-sanitize) - svg-sanitize - restrictive, visual-only SVG sanitizer (1 month ago)
+- [adulau/svg-sanitize](https://github.com/adulau/svg-sanitize) - svg-sanitize - restrictive, visual-only SVG sanitizer (2 months ago)
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone (2 months ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
